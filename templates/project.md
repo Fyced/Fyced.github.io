@@ -5,7 +5,7 @@ year:
 tags: []
 status: active # active | developing | exploring | research | paused
 summary:
-featured: false         #optional
+featured: false         #optional     #If it is a selected project
 beforeWebsite: false    #optional
 links:
   github:
