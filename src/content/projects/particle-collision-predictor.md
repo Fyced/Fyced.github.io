@@ -31,3 +31,7 @@ The third stage is meant to be the training of the model and the fourth one, whi
 
 ## Challenges & lessons
 Our first challenge is to transform those ROOT archives into usable information for our model. We are currently working on it.
+
+Our second challenge, at least for me, was to decide which channels to use in order to predict a Higgs Boson due to the loss of some data like neutrinos. So far I have decided to use the 2 photons and 4 leptons channel, which represents approximately the 3% of the collisions but for the moment is the best decision.
+
+## Bibliography

@@ -25,3 +25,5 @@ links:
 <!-->Link to logs
 [More in the log](#2026-10-27)
 <-->
+
+## Bibliography
