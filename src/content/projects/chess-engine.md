@@ -27,3 +27,6 @@ For the moment I have implemented the chess board, the negamax algorithm and a b
 
 ## Challenges & lessons
 In the basic material-driven evaluation, it had some flaws like developing the knight to the sides of the board, make a lot of queen moves and in slow positions it simply wasted moves due to the lack of material win within its depth. I will improve this strategy in the following versions.s
+
+Another dificulty/challenge was that it did a lot of draws by 3-fold repetition. This should be resolved in the 1.1 version
+
