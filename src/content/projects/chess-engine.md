@@ -2,7 +2,7 @@
 title: Chess Engine
 order: 3
 year: 2026
-tags: [C++, Algorithms, Minimax]
+tags: [C++, Algorithms, NegaMax, Pruning]
 status: developing
 summary: I'm seeking to build a program which evaluates chess positions based on parameters like value, tile control, center control and king exposure
 ---
@@ -23,10 +23,12 @@ After that, I can start with the evaluation. As of this early-thinking stage, I'
 
 ## Results
 
-For the moment I have implemented the chess board, the negamax algorithm and a basic material-driven evaluation function. I have played a few games myself against this early version of the algorithm with depth 3 and 4. With depth 3 the delay is minimal and it cannot be perceived, and it has a performance better than what I expected where it drew the first game and lost the second one but with a respectable game. With depth 4 the delay is perceivable, with a duration of more or less 3-7s, and with a more solid game strategy where the evaluation score was more alike to the chess.com one.
+For the moment I have implemented the chess board, the negamax algorithm with alpha-beta pruning and an evaluation function which takes into account center possesion and piece value. With depth 5 it responds instanteneusly now that it has alpha-beta pruning and it wins against me almost every time.
 
 ## Challenges & lessons
-In the basic material-driven evaluation, it had some flaws like developing the knight to the sides of the board, make a lot of queen moves and in slow positions it simply wasted moves due to the lack of material win within its depth. I will improve this strategy in the following versions.s
+In the basic material-driven evaluation, it had some flaws like developing the knight to the sides of the board, make a lot of queen moves and in slow positions it simply wasted moves due to the lack of material win within its depth. I will improve this strategy in the following versions
 
-Another dificulty/challenge was that it did a lot of draws by 3-fold repetition. This should be resolved in the 1.1 version
+Another dificulty/challenge was that it did a lot of draws by 3-fold repetition. This should be resolved in the 1.1 version by adding the evaluation to 0 when repeating moves
+In continuation to the previous, it indeed improved in that regard the amount of repetitions but in order to discourage it more I decided to return -0.5 in evaluation instead of 0 to repetition. Implemented in version 1.2
 
+Another obvious challenge was to analyse more depth with a reasonable time. Before optimizing it could do depth 4 instantaneusly and depth 5 with reasonable time. In order to improve in this regard I have implemented an alpha-beta pruning in version 2.
